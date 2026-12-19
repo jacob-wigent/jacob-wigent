@@ -7,11 +7,3 @@ Because of this, I choose to promise full transparency on the use of AI across a
 ## What Does This Look Like?
 
 In each of my public, maintained repositories, an **“AI Usage”** section is located near the top of the project's `README.md` file. This section is **never** AI-written, and describes the context and nature of AI utilization in the project using natural language. This section will also always include a link to *this* document for more information.
-
-The project's AI usage will be categorized using one of three [AI Disclosure Values](https://www.w3.org/community/reports/ai-content-disclosure/CG-FINAL-ai-content-disclosure-20261009/#disclosure-values) outlined by the World Wide Web Consortium:
-
-| Value | Meaning |
-| --- | --- |
-| `human-only` | A positive assertion that no AI was involved in producing this content. |
-| `ai-assisted` | AI was involved in producing the content, and a human reviewed it before publication. This spans the full range from light AI editing of human-written text to AI-drafted text, in each case reviewed by a human before publication. |
-| `ai-autonomous` | AI was involved in producing the content, and it was published without human review, regardless of whether a human prompted its generation. |
