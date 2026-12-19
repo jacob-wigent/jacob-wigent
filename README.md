@@ -7,4 +7,4 @@ I work toward building and sharing **clean, refined, and well-engineered** open-
 
 <hr>
 
-I aim to uphold the responsible use of artificial intelligence and guarantee transparent AI disclosure in each of my projects. Read my [AI Statement](AI.md) to learn more.
+I aim to uphold the responsible use of artificial intelligence and guarantee transparent AI usage disclosure in each of my projects. Read my [AI Statement](AI.md) to learn more.
