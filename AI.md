@@ -1,4 +1,4 @@
-# AI Use "Statement"
+# AI "Statement"
 
 As an engineer and developer, I recognize the powerful potential that AI holds as a tool for research, design, and review. As a human, I recognize the threat it poses to jobs, the environment, and our world’s capacity for creative and critical thinking. Combined with the ever-changing nature of AI, this duality makes it challenging, if not futile, to fully summarize what reasonable and ethical AI use looks like with just one statement.
 
